@@ -12,6 +12,7 @@ os.system("pip install lolcat")
 print(f"\033[32mWait.... \033[0m")
 shell_res= f'PS1="@{shell}\e[91m]>> \e[0m\]"'
 os.system("mv at-termux.sh /data/data/com.termux/files/usr/etc")
+os.system(f"echo 'clear' >> ~/.bashrc")
 os.system(f"echo 'bash /data/data/com.termux/files/usr/etc/at-termux.sh' >> ~/.bashrc")
 os.system(f"echo 'figlet {name} |lolcat' >> ~/.bashrc")
 os.system(f"echo '{shell_res}' >> ~/.bashrc")
